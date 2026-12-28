@@ -3,61 +3,66 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A personal portfolio for experience, publications, projects, and interests.">
+    <meta name="description" content="Ziyuan (Chris) Wang is a researcher and engineer at Carnegie Mellon University working on machine learning and reinforcement learning.">
     <title>Ziyuan (Chris) Wang</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="landscape.js" defer></script>
   </head>
-  <body id="top">
+  <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="site-header page-width">
-      <nav class="top-bar" aria-label="Site navigation">
-        <h1 class="site-name" id="name"><a href="#top">Ziyuan (Chris) Wang</a></h1>
-        <ul class="section-nav">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#interests">Interests</a></li>
-        </ul>
-      </nav>
-    </header>
+    <main class="poster" id="main-content" tabindex="-1">
+      <h1 class="name">Ziyuan (Chris) Wang</h1>
 
-    <main class="page-width" id="main-content" tabindex="-1">
-      <section class="intro" id="about" aria-label="About">
-        <p>I am a researcher and engineer interested broadly in machine learning and reinforcement learning. I am currently advised by <a href="https://www.cs.cmu.edu/~schneide/" target="_blank">Jeff Schneider</a> at Carnegie Mellon University. I was previously advised by <a href="https://doheny.org/researchers/zhihong-jewel-hu-phd-ece/" target="_blank">Dr. Zhihong Hu</a> and <a href="https://scholar.google.com/citations?user=kk6XSTsAAAAJ&hl=en" target="_blank">Dr. Srinivas Sadda</a> (now at Duke) at UCLA.</p>
-          <ul class="link-list" aria-label="Contact and profiles">
-          <li><a href="https://scholar.google.com/citations?user=rlKK3fQAAAAJ&hl=en" target="_blank">Scholar</a></li>
-          <li><a href="https://www.linkedin.com/in/z-chris-wang/" target="_blank">LinkedIn</a></li>
-        </ul>
-      </section>
+      <ul class="profiles" aria-label="Contact and profiles">
+        <li><a href="https://scholar.google.com/citations?user=rlKK3fQAAAAJ&hl=en" target="_blank">Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/z-chris-wang/" target="_blank">LinkedIn</a></li>
+      </ul>
 
-      <section class="portfolio-section" id="experience" aria-labelledby="experience-heading">
-        <h2 id="experience-heading">Experience</h2>
-        <ul class="experience-list">
-          <li class="experience-entry">
-            <h3>Carnegie Mellon University</h3>
-            <p>Graduate Researcher (RL Post-training)</p>
+      <div class="copy">
+        <section id="about" aria-label="About">
+        <p>I am a researcher and engineer interested broadly in machine learning and reinforcement learning.</p>
+        <p>I’m especially interested in fundamental ML that is efficient and verifiable: understanding mechanistically why a model improves, and building on that knowledge. As models grow more capable and complex, systems that make them efficient and verify their answers matter more and more.</p>
+        <p>I am currently advised by <a href="https://www.cs.cmu.edu/~schneide/" target="_blank">Jeff Schneider</a> at Carnegie Mellon University.</p>
+        <p>I was previously advised by <a href="https://doheny.org/researchers/zhihong-jewel-hu-phd-ece/" target="_blank">Dr. Zhihong Hu</a> and <a href="https://scholar.google.com/citations?user=kk6XSTsAAAAJ&hl=en" target="_blank">Dr. Srinivas Sadda</a> (now at Duke) at UCLA.</p>
+        <p>I am also interested in building (engineering) solutions to problems, and was a co-founder of the start-up <a href="https://storyhero.gg" target="_blank">storyhero.gg</a>.</p>
+        </section>
+      </div>
+
+      <section class="experience" id="experience" aria-labelledby="experience-heading">
+        <h2 class="visually-hidden" id="experience-heading">Experience</h2>
+        <ul>
+          <li>
             <span class="entry-date">2026 – Present</span>
+            <div>
+              <h3>Carnegie Mellon University</h3>
+              <p>Graduate Researcher (RL Post-training)</p>
+            </div>
           </li>
-          <li class="experience-entry">
-            <h3>Amazon</h3>
-            <p>Software Development Engineer II</p>
+          <li>
             <span class="entry-date">2024 – 2026</span>
+            <div>
+              <h3>Amazon</h3>
+              <p>Software Development Engineer II</p>
+            </div>
           </li>
-          <li class="experience-entry">
-            <h3>UCLA</h3>
-            <p>Researcher</p>
+          <li>
             <span class="entry-date">2020 – 2024</span>
+            <div>
+              <h3>UCLA</h3>
+              <p>Researcher (ML/CV)</p>
+            </div>
           </li>
-            <li class="experience-entry">
-            <h3>UCLA</h3>
-            <p>Volunteer</p>
+          <li>
             <span class="entry-date">2017 – 2020</span>
+            <div>
+              <h3>UCLA</h3>
+              <p>Volunteer (ML/CV)</p>
+            </div>
           </li>
         </ul>
       </section>
-<!--
+      <!--
       <section class="portfolio-section" id="publications" aria-labelledby="publications-heading">
         <h2 id="publications-heading">Publications</h2>
         <article class="work-entry">
@@ -88,14 +93,11 @@
         </article>
       </section>
     -->
-      <section class="portfolio-section" id="interests" aria-labelledby="interests-heading">
-        <h2 id="interests-heading">Interests</h2>
-        <p>Outside of work, I enjoy going to the gym, drawing, competitive video games, and anime/manhwa. Most recently I've been reading <a href="https://www.webtoons.com/en/action/the-regressed-mercenary-has-a-plan/list?title_no=7261" target="_blank">The Regressed Mercenary Has a Plan</a></p>
-      </section>
     </main>
 
-    <footer class="site-footer page-width">
-      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-    </footer>
+    <figure class="landscape">
+      <canvas id="landscape" role="img" aria-label="Ink-stippled reward landscape with small agents climbing towards its peaks"></canvas>
+      <figcaption>Click the landscape to drop an agent. It climbs towards reward.</figcaption>
+    </figure>
   </body>
 </html>

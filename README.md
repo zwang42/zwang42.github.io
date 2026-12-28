@@ -1,13 +1,14 @@
 # Personal website
 
-A single-page portfolio with sections for a bio, experience, publications, projects, and interests. The site uses plain HTML and CSS and is ready for GitHub Pages.
+A one-screen poster with a bio, experience, and an interactive ink-stippled reward landscape. Publications and projects sections are ready to uncomment in `index.html`. The site uses plain HTML, CSS, and a small dependency-free script, and is ready for GitHub Pages.
 
 ## Customize
 
-- In `index.html`, replace the name, page title, meta description, bio, and sample entries. Duplicate an experience row or work entry to add another item, or remove sections you do not use and their matching navigation links.
+- In `index.html`, replace the name, page title, meta description, bio, and sample entries. Duplicate an experience row or work entry to add another item.
 - Replace contact and resource labels with links as you add destinations. For example, change `<li>Email</li>` to `<li><a href="mailto:you@example.com">Email</a></li>` and remove any unused labels.
 - To add a thumbnail, place the image in an `images/` folder and insert `<img class="work-thumbnail" src="images/project.jpg" alt="Describe what the image shows" loading="lazy">` before the text `div` inside a work entry. Use descriptive alternative text and keep image paths relative.
-- Edit the custom properties at the top of `styles.css` to change the palette or fonts.
+- Edit the custom properties at the top of `styles.css` to change the palette or fonts. Text is written in normal case and lowercased by `text-transform` on `body`.
+- `landscape.js` draws the landscape. Edit `PEAKS` to move or resize the hills; colors come from `styles.css`.
 
 The type stack uses installed Avenir Next fonts when available and includes a local copy of Manrope for Latin text. [Manrope license](fonts/manrope-OFL.txt)
 
